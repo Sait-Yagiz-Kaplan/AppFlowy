@@ -39,6 +39,10 @@ AppFlowy is the AI workspace where you achieve more without losing control of yo
 <p align="center" >
     <img src="https://github.com/user-attachments/assets/e83dd1a3-4975-4d0e-91a1-9eb6e0d248cd" alt="Work across devices" width="1040px" /></p>
 
+## About this fork
+
+This repository is a fork of [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy). For official releases and project-wide issues, use the [upstream releases](https://github.com/AppFlowy-IO/AppFlowy/releases) and [upstream issue tracker](https://github.com/AppFlowy-IO/AppFlowy/issues). For development in this checkout, start with the [contributor guide](doc/CONTRIBUTING.md) and the [Flutter app notes](frontend/appflowy_flutter/README.md).
+
 ## User Installation
 
 - [Download AppFlowy Desktop (macOS, Windows, and Linux)](https://github.com/AppFlowy-IO/AppFlowy/releases)
